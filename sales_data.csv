@@ -1,0 +1,16 @@
+Order_Date,Product,Category,Region,Sales,Profit
+2025-01-01,Laptop,Technology,North,50000,8000
+2025-01-05,Mouse,Technology,South,1500,300
+2025-01-10,Keyboard,Technology,East,2500,500
+2025-01-15,Chair,Furniture,West,7000,1200
+2025-01-20,Table,Furniture,North,12000,2500
+2025-02-01,Printer,Technology,South,10000,1800
+2025-02-05,Bookcase,Furniture,East,9000,1500
+2025-02-10,Phone,Technology,West,30000,6000
+2025-02-15,Headphones,Technology,North,4000,700
+2025-02-20,Sofa,Furniture,South,25000,5000
+2025-03-01,Laptop,Technology,East,55000,9000
+2025-03-05,Chair,Furniture,West,8000,1400
+2025-03-10,Phone,Technology,North,32000,6500
+2025-03-15,Table,Furniture,South,15000,3000
+2025-03-20,Printer,Technology,East,11000,2000
